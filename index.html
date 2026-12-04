@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>trmxvibs | Lokesh Kumar — Security Researcher &amp; CLI Architect</title>
+  <meta
+    name="description"
+    content="Portfolio of Lokesh Kumar (trmxvibs) — Security Researcher, CLI Automation Architect, and Linux/Termux Tooling Developer."
+  />
+  <meta property="og:title" content="trmxvibs | Lokesh Kumar" />
+  <meta
+    property="og:description"
+    content="Security tooling, CLI automation frameworks, and Linux/Termux utilities."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#top" class="brand">
+        <span class="brand-prompt">~/</span>trmxvibs<span class="cursor-blink">_</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#terminal">Terminal</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li>
+          <a href="https://github.com/trmxvibs" target="_blank" rel="noopener noreferrer" class="nav-cta">
+            GitHub ↗
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-content">
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          <span>Available for Security Tooling &amp; CLI Automation</span>
+        </div>
+        <h1 class="hero-title">
+          Hi, I'm <span class="accent-text">Lokesh Kumar</span>
+          <span class="handle-badge">@trmxvibs</span>
+        </h1>
+        <p class="hero-subtitle">
+          Security Researcher &amp; CLI Architect building high-speed automation frameworks,
+          universal package wrappers, and OSINT / reconnaissance tooling for
+          <strong>Linux</strong> &amp; <strong>Termux</strong>.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Explore Projects</a>
+          <a href="#terminal" class="btn btn-secondary">Launch Interactive CLI</a>
+          <a
+            href="https://github.com/trmxvibs"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-ghost"
+          >
+            View GitHub Profile ↗
+          </a>
+        </div>
+
+        <div class="hero-metrics" id="githubMetrics">
+          <div class="metric-card">
+            <span class="metric-value" id="metricRepos">8+</span>
+            <span class="metric-label">Public Repos</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value" id="metricFollowers">—</span>
+            <span class="metric-label">Followers</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">1000+</span>
+            <span class="metric-label">Tools Indexed (Tool-X)</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">Linux / Termux</span>
+            <span class="metric-label">Primary Target</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-terminal-card" aria-label="Quick profile summary">
+        <div class="window-bar">
+          <div class="window-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="window-title">trmxvibs@kali-termux: ~</span>
+        </div>
+        <pre class="code-preview"><code><span class="cmd-prompt">$</span> cat profile.json
+{
+  <span class="json-key">"name"</span>: <span class="json-str">"Lokesh Kumar"</span>,
+  <span class="json-key">"handle"</span>: <span class="json-str">"trmxvibs"</span>,
+  <span class="json-key">"focus"</span>: [
+    <span class="json-str">"CLI Automation Frameworks"</span>,
+    <span class="json-str">"Security &amp; OSINT Tooling"</span>,
+    <span class="json-str">"Cross-Platform Package Wrappers"</span>
+  ],
+  <span class="json-key">"flagship"</span>: <span class="json-str">"Tool-X"</span>,
+  <span class="json-key">"environments"</span>: [<span class="json-str">"Linux"</span>, <span class="json-str">"Termux"</span>]
+}
+<span class="cmd-prompt">$</span> <span class="cursor-blink">█</span></code></pre>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section container">
+      <div class="section-header">
+        <span class="section-tag">01 // WHOAMI</span>
+        <h2>Engineering fast, reliable terminal workflows</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Security &amp; Recon</h3>
+          <p>
+            Designing structured reconnaissance, auditing, and OSINT utilities like
+            <strong>Tool-X</strong>, <strong>NetSentry-Framework</strong>, and
+            <strong>wifi-audit-tool</strong> with clean CLI ergonomics.
+          </p>
+        </div>
+        <div class="about-card">
+          <h3>CLI &amp; DevOps Automation</h3>
+          <p>
+            Eliminating repetitive setup across distributions with <strong>pkgwrap</strong>
+            (bridging <code>apt</code>, <code>pacman</code>, <code>dnf</code>, <code>brew</code>,
+            and <code>winget</code>) and pre-boot validation via <strong>EnvSanityCheck</strong>.
+          </p>
+        </div>
+        <div class="about-card">
+          <h3>Termux &amp; Linux Ecosystem</h3>
+          <p>
+            Making mobile and desktop terminal environments approachable through
+            <strong>termux-commands</strong>—a practical A–Z reference for everyday and advanced
+            shell mastery.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section container">
+      <div class="section-header projects-header">
+        <div>
+          <span class="section-tag">02 // REPOSITORIES</span>
+          <h2>Featured Projects</h2>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="security">Security &amp; OSINT</button>
+          <button class="filter-btn" data-filter="cli">CLI &amp; DevOps</button>
+          <button class="filter-btn" data-filter="docs">Guides &amp; AI</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <article class="project-card" data-category="security">
+          <div class="project-top">
+            <span class="project-badge">Flagship</span>
+            <span class="project-lang">Shell / Python</span>
+          </div>
+          <h3>Tool-X</h3>
+          <p>
+            Advanced centralized CLI framework &amp; numeric-ID installer automating the setup of
+            1,000+ penetration testing, hacking, and OSINT tools for Termux and Linux.
+          </p>
+          <div class="project-footer">
+            <a href="https://github.com/trmxvibs/Tool-X" target="_blank" rel="noopener noreferrer">
+              View Repo ↗
+            </a>
+            <button class="copy-btn" data-copy="git clone https://github.com/trmxvibs/Tool-X.git">
+              Copy Clone
+            </button>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="security">
+          <div class="project-top">
+            <span class="project-badge">Recon</span>
+            <span class="project-lang">Python / Shell</span>
+          </div>
+          <h3>NetSentry-Framework</h3>
+          <p>
+            Automated reconnaissance and vulnerability assessment framework built to streamline
+            network discovery and structured security workflows.
+          </p>
+          <div class="project-footer">
+            <a
+              href="https://github.com/trmxvibs/NetSentry-Framework"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Repo ↗
+            </a>
+            <button
+              class="copy-btn"
+              data-copy="git clone https://github.com/trmxvibs/NetSentry-Framework.git"
+            >
+              Copy Clone
+            </button>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="cli">
+          <div class="project-top">
+            <span class="project-badge">Automation</span>
+            <span class="project-lang">Python</span>
+          </div>
+          <h3>pkgwrap</h3>
+          <p>
+            Universal Python CLI wrapper unifying package management commands across
+            <code>apt</code>, <code>pacman</code>, <code>dnf</code>, <code>brew</code>, and
+            <code>winget</code>.
+          </p>
+          <div class="project-footer">
+            <a href="https://github.com/trmxvibs/pkgwrap" target="_blank" rel="noopener noreferrer">
+              View Repo ↗
+            </a>
+            <button class="copy-btn" data-copy="git clone https://github.com/trmxvibs/pkgwrap.git">
+              Copy Clone
+            </button>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="cli">
+          <div class="project-top">
+            <span class="project-badge">DevOps</span>
+            <span class="project-lang">Python</span>
+          </div>
+          <h3>EnvSanityCheck</h3>
+          <p>
+            Lightweight Python DevOps utility that validates required <code>.env</code> variables
+            before applications boot, preventing silent misconfiguration failures.
+          </p>
+          <div class="project-footer">
+            <a
+              href="https://github.com/trmxvibs/EnvSanityCheck"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Repo ↗
+            </a>
+            <button
+              class="copy-btn"
+              data-copy="git clone https://github.com/trmxvibs/EnvSanityCheck.git"
+            >
+              Copy Clone
+            </button>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="security">
+          <div class="project-top">
+            <span class="project-badge">Auditing</span>
+            <span class="project-lang">Shell / Python</span>
+          </div>
+          <h3>wifi-audit-tool</h3>
+          <p>
+            Focused wireless auditing utility designed for authorized security assessments and
+            network posture testing in Linux environments.
+          </p>
+          <div class="project-footer">
+            <a
+              href="https://github.com/trmxvibs/wifi-audit-tool"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Repo ↗
+            </a>
+            <button
+              class="copy-btn"
+              data-copy="git clone https://github.com/trmxvibs/wifi-audit-tool.git"
+            >
+              Copy Clone
+            </button>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="security">
+          <div class="project-top">
+            <span class="project-badge">OSINT</span>
+            <span class="project-lang">Python</span>
+          </div>
+          <h3>scaling-engine</h3>
+          <p>
+            Instagram OSINT and profile analysis utility crafted for structured open-source
+            intelligence gathering and metadata inspection.
+          </p>
+          <div class="project-footer">
+            <a
+              href="https://github.com/trmxvibs/scaling-engine"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Repo ↗
+            </a>
+            <button
+              class="copy-btn"
+              data-copy="git clone https://github.com/trmxvibs/scaling-engine.git"
+            >
+              Copy Clone
+            </button>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="docs">
+          <div class="project-top">
+            <span class="project-badge">Reference</span>
+            <span class="project-lang">Markdown</span>
+          </div>
+          <h3>termux-commands</h3>
+          <p>
+            Comprehensive A–Z reference guide detailing essential Termux and Linux commands with
+            clear, practical examples for everyday terminal usage.
+          </p>
+          <div class="project-footer">
+            <a
+              href="https://github.com/trmxvibs/termux-commands"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Repo ↗
+            </a>
+            <button
+              class="copy-btn"
+              data-copy="git clone https://github.com/trmxvibs/termux-commands.git"
+            >
+              Copy Clone
+            </button>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="docs">
+          <div class="project-top">
+            <span class="project-badge">AI Skills</span>
+            <span class="project-lang">Markdown / Claude</span>
+          </div>
+          <h3>day-trader-skill-india</h3>
+          <p>
+            Specialized Claude Code skills tailored for NSE (India) day-trading research, setup
+            analysis, and disciplined risk/reward tracking.
+          </p>
+          <div class="project-footer">
+            <a
+              href="https://github.com/trmxvibs/day-trader-skill-india"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Repo ↗
+            </a>
+            <button
+              class="copy-btn"
+              data-copy="git clone https://github.com/trmxvibs/day-trader-skill-india.git"
+            >
+              Copy Clone
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive Terminal Section -->
+    <section id="terminal" class="section container">
+      <div class="section-header">
+        <span class="section-tag">03 // INTERACTIVE SHELL</span>
+        <h2>Try the trmxvibs CLI</h2>
+      </div>
+
+      <div class="interactive-terminal">
+        <div class="window-bar">
+          <div class="window-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <span class="window-title">interactive-shell — type "help" to begin</span>
+        </div>
+        <div class="terminal-output" id="terminalOutput" aria-live="polite">
+          <div class="term-line info">
+            Welcome to <strong>trmxvibs-sh v2.0</strong>. Type <code>help</code> to see available
+            commands.
+          </div>
+        </div>
+        <form class="terminal-input-row" id="terminalForm">
+          <label for="terminalInput" class="cmd-prompt">guest@trmxvibs:~$</label>
+          <input
+            type="text"
+            id="terminalInput"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="help | whoami | projects | stack | github | clear"
+          />
+        </form>
+      </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="stack" class="section container">
+      <div class="section-header">
+        <span class="section-tag">04 // ARSENAL</span>
+        <h2>Languages, Environments &amp; Tools</h2>
+      </div>
+      <div class="stack-grid">
+        <div class="stack-group">
+          <h3>Core Languages</h3>
+          <div class="tag-list">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Bash / Zsh</span>
+            <span class="tech-tag">HTML / CSS / JS</span>
+            <span class="tech-tag">Markdown</span>
+          </div>
+        </div>
+        <div class="stack-group">
+          <h3>Environments</h3>
+          <div class="tag-list">
+            <span class="tech-tag">Linux (Kali / Ubuntu / Arch)</span>
+            <span class="tech-tag">Termux (Android)</span>
+            <span class="tech-tag">Git &amp; GitHub</span>
+            <span class="tech-tag">Docker / CLI</span>
+          </div>
+        </div>
+        <div class="stack-group">
+          <h3>Domains</h3>
+          <div class="tag-list">
+            <span class="tech-tag">OSINT &amp; Recon</span>
+            <span class="tech-tag">Package Automation</span>
+            <span class="tech-tag">DevOps Sanity Checks</span>
+            <span class="tech-tag">AI Agent Skills</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Lokesh Kumar (trmxvibs)</strong>
+        <p>Built for GitHub Pages · Open Source CLI &amp; Security Tooling</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/trmxvibs" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/trmxvibs?tab=repositories" target="_blank" rel="noopener noreferrer">
+          Repositories
+        </a>
+        <a href="#top">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
